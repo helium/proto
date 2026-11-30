@@ -507,7 +507,9 @@ service poc_mobile {
   rpc submit_data_transfer_session(data_transfer_session_req_v1)
       returns (data_transfer_session_resp_v1);
   rpc submit_subscriber_location(subscriber_location_req_v1)
-      returns (subscriber_location_resp_v1);
+      returns (subscriber_location_resp_v1) {
+    option deprecated = true;
+  };
   rpc submit_coverage_object(coverage_object_req_v1)
       returns (coverage_object_resp_v1);
   rpc submit_threshold_report(radio_threshold_report_req_v1)
@@ -520,7 +522,9 @@ service poc_mobile {
       returns (service_provider_boosted_rewards_banned_radio_resp_v1);
   rpc submit_subscriber_verified_mapping_event(
       subscriber_verified_mapping_event_req_v1)
-      returns (subscriber_verified_mapping_event_res_v1);
+      returns (subscriber_verified_mapping_event_res_v1) {
+    option deprecated = true;
+  };
   rpc submit_hex_usage_stats_report(hex_usage_stats_req_v1)
       returns (hex_usage_stats_res_v1);
   rpc submit_radio_usage_stats_report(radio_usage_stats_req_v1)
@@ -532,7 +536,9 @@ service poc_mobile {
   rpc submit_unique_connections(unique_connections_req_v1)
       returns (unique_connections_resp_v1);
   rpc submit_subscriber_mapping_activity(subscriber_mapping_activity_req_v1)
-      returns (subscriber_mapping_activity_res_v1);
+      returns (subscriber_mapping_activity_res_v1) {
+    option deprecated = true;
+  };
   rpc submit_ban(ban_req_v1) returns (ban_resp_v1);
   rpc submit_enabled_carriers_info(enabled_carriers_info_req_v1)
       returns (enabled_carriers_info_resp_v1);
